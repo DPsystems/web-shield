@@ -7,6 +7,9 @@
 # IPs to avoid blocking:
 # 3.33.152.147, 172.65.32.248 - letsencrypt certbot server
 #
+# eu - system probes
+77.216.128.0/17
+
 # sc - system probes
 94.26.106.0/24
 

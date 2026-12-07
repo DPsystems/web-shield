@@ -7,6 +7,10 @@
 # 172.65.32.248 - letsencrypt server  (part of Cloudflair 172.64.0.0/13 not blocked)
 #
 ######
+# ca palo alto networks hacking/scanning
+147.185.136.0/22
+147.185.132.0/22
+
 # us fl fdcservers
 198.16.64.0/18
 
