@@ -7,6 +7,9 @@
 # IPs to avoid blocking:
 # 3.33.152.147, 172.65.32.248 - letsencrypt certbot server
 #
+# uk hacking
+217.146.80.0/20
+
 # eu - system probes
 77.216.128.0/17
 
@@ -107,6 +110,7 @@
 45.61.48.0/20
 
 # finegroupservers - hacking
+193.42.245.0/24
 5.181.168.0/22
 5.183.252.0/22
 185.81.144.0/22
