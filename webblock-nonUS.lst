@@ -7,6 +7,12 @@
 # IPs to avoid blocking:
 # 3.33.152.147, 172.65.32.248 - letsencrypt certbot server
 #
+# hacking/probing
+57.141.14.0/24
+
+# lt hacking
+141.98.10.0/24
+
 # uk hacking
 217.146.80.0/20
 
