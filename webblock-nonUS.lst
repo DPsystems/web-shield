@@ -1092,6 +1092,7 @@
 
 # uk - linode.com - cloud hosting
 139.162.0.0/16
+172.232.0.0/13
 
 # pa - hacking
 31.7.56.0/21
