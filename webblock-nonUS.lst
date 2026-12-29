@@ -7,6 +7,9 @@
 # IPs to avoid blocking:
 # 3.33.152.147, 172.65.32.248 - letsencrypt certbot server
 #
+# ph fake orders
+182.255.40.0/22
+
 # us logicweb hacking/fake orders
 98.159.32.0/20
 
