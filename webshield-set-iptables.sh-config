@@ -92,6 +92,7 @@ if [[ $CONT =~ ^(y|Y|$) ]]; then # this also accept ENTER, to default to No remo
 # alternate (more cpu intensive) way of notifying them they've been rejected
 IPTABLES_DROPTYPE="REJECT --reject-with icmp-host-prohibited"
 #IPTABLES_DROPTYPE="REJECT --reject-with icmp-port-unreachable"
+#IPTABLES_DROPTYPE="REJECT --reject-with tcp-reset"
 # default just drop
 #IPTABLES_DROPTYPE="DROP"
 
