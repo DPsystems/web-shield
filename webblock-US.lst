@@ -7,6 +7,9 @@
 # 172.65.32.248 - letsencrypt server  (part of Cloudflair 172.64.0.0/13 not blocked)
 #
 ######
+# us ghostynetworks - hacking
+185.242.3.0/24
+
 # us internet-census group
 45.156.129.0/24
 
@@ -408,6 +411,7 @@
 23.148.144.0/23
 
 # us - censys.io - scanning servic
+66.132.172.0/24
 66.132.195.0/24
 162.142.125.0/24
 167.248.133.0/24
